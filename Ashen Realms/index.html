@@ -1,0 +1,35 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="A branching fantasy RPG adventure with classes, quests, relics, choices, and multiple endings."><title>Ashen Realms | The Shattered Crown</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script></head><body><a class="skip-link" href="#main">Skip to main content</a><header class="site-header"><div class="nav-wrap"><a class="logo" href="index.html">ASHEN<span>REALMS</span></a><nav aria-label="Main navigation"><ul class="nav-links"><li><a aria-current="page" href="index.html">Play</a></li><li><a href="about.html">The Realm</a></li><li><a href="features.html">Codex</a></li><li><a href="contact.html">Guild Hall</a></li></ul></nav></div></header>
+<main id="main">
+<section class="hero"><div class="container"><div class="hero-content"><p class="eyebrow">A MASSIVE STORY. YOUR LEGEND.</p><h1>THE SHATTERED<br><span>CROWN</span></h1><p class="hero-copy">The old kingdoms have fallen. Ancient powers stir beneath the Ashen Vale, and every faction wants the fragments of a crown that can rewrite the world. Choose your calling, forge alliances, and decide what rises from the ruins.</p><div class="button-row"><a href="#adventure" class="btn">Enter the realm ⚔</a><a href="about.html" class="btn secondary">Explore the lore</a></div><div class="hero-badges"><span>✦ Branching story</span><span>⚔ 3 playable classes</span><span>♜ Multiple endings</span><span>◈ Save your progress</span></div></div></div></section>
+<section class="section" id="adventure"><div class="container"><div class="section-head"><div><p class="eyebrow">YOUR CHRONICLE BEGINS</p><h2>Adventure awaits, <span class="gold">wanderer.</span></h2></div><p class="muted">Make choices, earn experience, discover relics, and shape the story. Your decisions change which paths become available and which ending you earn.</p></div>
+<div class="game-shell">
+<aside class="side-panel" aria-label="Character status">
+  <div class="avatar" id="player-avatar">✦</div><div class="player-name" id="player-name">New Wanderer</div><div class="class-label" id="player-class">Unchosen destiny</div>
+  <div class="side-divider"></div>
+  <div class="statline"><span>Health</span><b id="health-label">100 / 100</b></div><div class="bar"><span id="health-bar" style="width:100%"></span></div>
+  <div class="statline"><span>Experience</span><b id="xp-label">0 / 100 XP</b></div><div class="bar xp"><span id="xp-bar" style="width:0%"></span></div>
+  <div class="side-divider"></div><div class="mini-stats"><div class="mini-stat"><strong id="level-stat">1</strong><small>Level</small></div><div class="mini-stat"><strong id="gold-stat">0</strong><small>Gold</small></div><div class="mini-stat"><strong id="renown-stat">0</strong><small>Renown</small></div></div>
+  <div class="side-divider"></div><h3>Inventory</h3><div id="inventory" class="inventory"><div class="item empty">No relics yet</div></div>
+  <div class="side-divider"></div><h3>Chronicle</h3><ul id="quest-list" class="quest-list"><li>Your legend is waiting to be written.</li></ul>
+  <div class="side-divider"></div><div class="button-row"><button class="btn secondary btn-small" id="save-game" type="button">Save game</button><button class="btn ghost btn-small" id="reset-game" type="button">New game</button></div>
+  <p class="muted" style="font-size:.72rem">Progress saves in this browser on this device.</p>
+</aside>
+<section class="game-panel" aria-label="Adventure story">
+  <div class="scene-banner" id="scene-banner"><div><p class="eyebrow" id="scene-kicker">PROLOGUE · THE FIRST SPARK</p><h2 id="scene-title">A Crown in Ashes</h2></div></div>
+  <div class="scene-content"><div class="scene-meta"><span class="pill" id="scene-location">Ashen Vale</span><span class="pill" id="scene-chapter">Chapter 1</span><span class="pill" id="scene-threat">Unknown threat</span></div>
+    <div id="character-creation"><p class="story-text">Before the world remembers your name, choose the path that will define it. Your class shapes your strengths and the way you face danger.</p>
+      <div class="class-grid">
+        <button class="choice" data-class="Warden" type="button"><strong>🛡 Warden</strong><small>A stalwart guardian. More health, defensive choices, and strength in protecting others.</small></button>
+        <button class="choice" data-class="Arcanist" type="button"><strong>🔮 Arcanist</strong><small>A scholar of forbidden magic. Insight, ancient runes, and powerful arcane solutions.</small></button>
+        <button class="choice" data-class="Ranger" type="button"><strong>🏹 Ranger</strong><small>A scout of the wild. Keen senses, survival instincts, and paths hidden from others.</small></button>
+      </div>
+      <div class="field"><label for="hero-name">Name your hero</label><input id="hero-name" maxlength="18" placeholder="Enter a hero name" value="Aerin"></div>
+      <button class="btn" id="begin-game" type="button">Begin your legend →</button>
+    </div>
+    <div id="story-view" hidden><p class="story-text" id="scene-text"></p><div class="choice-grid" id="choice-list"></div><div class="game-actions"><button class="btn secondary btn-small" id="journal-toggle" type="button">View journal</button><button class="btn ghost btn-small" id="restart-chapter" type="button">Restart story</button></div><div class="log-box" id="journal" hidden><h4>✧ JOURNAL OF THE WANDERER</h4><div id="journal-entries"></div></div></div>
+    <div id="ending-view" hidden class="ending"><p class="eyebrow">YOUR STORY IS WRITTEN</p><h2 id="ending-title">A New Dawn</h2><p id="ending-text"></p><p class="gold" id="ending-summary"></p><button class="btn" id="new-journey" type="button">Begin another journey ↻</button></div>
+  </div>
+</section>
+</div></div></section>
+</main>
+<footer class="site-footer"><div class="container"><div class="footer-grid"><div><a class="logo" href="index.html">ASHEN<span>REALMS</span></a><p>A branching fantasy adventure. Shape your legend, gather allies, and decide the fate of the Shattered Crown.</p></div><div><strong class="gold">Discover</strong><ul class="footer-links"><li><a href="about.html">World lore</a></li><li><a href="features.html">Classes & systems</a></li><li><a href="index.html">Start adventure</a></li></ul></div><div><strong class="gold">The guild</strong><ul class="footer-links"><li><a href="contact.html">Guild Hall</a></li><li><a href="https://www.dndbeyond.com/" target="_blank" rel="noopener">Fantasy inspiration ↗</a></li></ul></div></div><div class="footer-bottom"><span>© <span class="year"></span> Ashen Realms · CIS099 fantasy RPG project</span><span>Single-player story demo · MMO-inspired world</span></div></div></footer></body></html>
